@@ -1,0 +1,234 @@
+
+
+.weather-container {
+  background: rgba(229, 227, 244, 0.9);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 1200px;
+  width: 90%;
+  text-align: center;
+  margin-top: 50px;
+  margin-left: 171px;
+  flex-grow: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: slideIn 0.5s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden; /* Prevents content from overflowing */
+}
+
+.weather-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Weather Section */
+.weather-container h2 {
+  font-size: 2em;
+  color: rgb(4, 117, 127);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-bottom: 20px;
+}
+
+.weather-container input {
+  padding: 10px;
+  font-size: 1em;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.weather-container .weather-card {
+  width: 300px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: #c4ffee;
+  border-radius: 8px;
+  padding-bottom: 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.weather-card h3,p{
+  margin-bottom: -5px;
+}
+.rac{
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.rac h2{
+  color: rgb(6, 137, 148);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.rain-alerts{
+  display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+   margin-bottom: 40px;
+}
+
+.rain-alert p{
+    font-family:cursive;
+    color: rgb(17, 1, 55);
+}
+
+.seasonal-crops ul li{
+    padding: 5px;
+    color: #052796;
+}
+
+.seasonal-crops ul{
+  list-style-type: none;
+}
+
+.weather-container .error-message {
+  color: rgb(219, 195, 195);
+}
+
+.weather-container .loading-message {
+  font-style: italic;
+}
+
+/* Services Section */
+.services-container {
+  /* margin-top: 200p; */
+  padding: 40px 20px;
+}
+
+.service-title {
+  text-align: center;
+  font-size: 2em;
+  color: #005f99;
+  margin-bottom: 10px;
+  margin-left: 60px;
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.service-card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+  font-size: 2.5em;
+  color: #005f99;
+  margin-bottom: 10px;
+}
+
+.service-title {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.service-description {
+  font-size: 0.9em;
+  color: #555;
+}
+
+.service-link {
+  color: #005f99;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.service-link:hover {
+  text-decoration: underline;
+}
+
+.container-weather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1240px;
+  padding: 20px;
+  position: relative;
+  margin-bottom: 180px;
+  margin-top: 50px;
+  margin-left: 140px;
+  background-color: rgb(201, 244, 255);
+  background-position: center;
+  height: 100vh;
+  height: 1000px;
+  
+}
+
+.content-weather {
+  text-align: left;
+  margin-bottom: 20px;
+  margin-top: 170px;
+  margin-left: 200px;
+}
+
+.sub-heading-weather {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #a78560; 
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  margin-top: -150px;
+  margin-left: 70px;
+}
+
+.main-heading-weather {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2c2c2c; /* Dark Gray */
+  margin-bottom: 20px;
+  line-height: 1.2;
+  margin-left: -300px;
+  margin-top: -20px;
+}
+
+.main-heading-weather span {
+  color: #d39f5c; 
+}
+
+.description-weather {
+  font-size: 1rem;
+  color: #4a4a4a; /* Medium Gray */
+  line-height: 1.6;
+  margin-bottom: 8px;
+  margin-top: -2px;
+}
+
+.desccc-weather{
+  margin-top: -20px;
+  margin-left: -170px;
+}
+
+/* Image Styling */
+.image-containerss-weather {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: -320px; /* Overlap effect */
+}
+
+.farming-imagess-weather {
+  width: 1000px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: -440px;
+  margin-bottom: 80px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+

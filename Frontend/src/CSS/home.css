@@ -1,0 +1,903 @@
+/* Styles for the slider container */
+.homepage-slider {
+  margin-top: 100px;
+    position: relative;
+    top: 100px;
+    width: 100%;
+    height: 450px;
+    background-image: url('../Images/forlogin2.jpg');
+  }
+
+  .homepage{
+    width: 100px;
+    position: relative;
+    bottom: 100px;
+  }
+
+  .prev-btn {
+    left: 19px; /* Position it to the left */
+  }
+  .nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    color: white; /* White text color for the arrows */
+    border: none;
+    border-radius: 50%;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 20px; /* Size of the arrow */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-image: url('../Images/forlogin2.jpg'); */
+  }
+  /* Right arrow (next) */
+  .next-btn {
+    left: 1500px; /* Position it to the right */
+  }
+  
+  /* Styles for individual slides */
+  .slide {
+    position: absolute;
+    top: 0;
+    left: 0%; 
+    width: 1263px;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    opacity: 0; /* Make slides invisible by default */
+    transition: transform 0.8s ease-in-out, opacity 0.8s ease-in-out;
+  }
+
+  .dots-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 160px;
+    gap: 10px;
+    width: 500px;
+    margin-left: 540px;
+    margin-bottom: -120px;
+  }
+  
+  .dot {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dot.active {
+    background-color: #333; /* Highlight color for the active dot */
+  }
+  
+  .slide-content{
+    transform: translateX(10);
+    position: relative;
+    top: 200px;
+  }
+  
+  /* Active slide */
+  .slide.active {
+    left: 0; 
+    transform: translateX(1);
+    opacity: 1; /* Make the active slide fully visible */
+    z-index: 1; /* Ensure it is above the others */
+  }
+  
+  .slide.active {
+    display: block; /* Show the active slide */
+  }
+  
+  /* Buttons inside each slide */
+  .buttons {
+    margin-top: 20px;
+  }
+  
+  .buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .buttons .btn-primary {
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    margin-left:580px;
+    margin-top:10px;
+  }
+  
+  .buttons .btn-secondary {
+    background-color: #6c757d;
+    color: white;
+    text-decoration: none;
+    margin-top:10px;
+    margin-left:30px;
+  }
+
+  /* Card Section Container */
+.card-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  /* background-color: #e0e6ed; */
+  background-color: #f9fafc;
+  margin-top: 150px;
+  margin-bottom: -40px;
+  width: 1100px;
+  margin-left: 45px;
+}
+
+/* Individual Card */
+.card {
+  background: #ffffff;
+  border: 2px solid #e0e6ed;
+  border-radius: 12px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 250px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon Styling */
+.card-icon {
+  font-size: 50px;
+  color: #f9a826;
+  margin-bottom: 15px;
+}
+
+/* Title Styling */
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+/* Description Styling */
+.card-description {
+  font-size: 0.95rem;
+  color: #6c757d;
+  line-height: 1.5;
+}
+
+/* Container */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  width: 1000px;
+  margin-left: 90px;
+  margin-right: 100px;
+  margin-top: 80px;
+  gap: 30px;
+}
+
+/* Left Image */
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Right Content */
+.about-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.subheading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff7f50;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.heading {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin: 15px 0;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Features Section */
+.features {
+  margin-top: 20px;
+  display: flex;
+}
+
+.feature-card {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 30px;
+  color: #ff7f50;
+  margin-right: 15px;
+}
+
+.feature-card h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0 0;
+}
+
+.maincon {
+  display: flex;
+  height: 700px;
+  width: 1263px;
+  margin-top: 100px;
+  background-image: url('../Images/forlogin.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.image-section, .content-section {
+  flex: 1;
+  padding: 20px;
+  height: 10px;
+}
+
+.image-section img {
+  width: 100%;
+  height: auto;
+  margin-top: -100px;
+  margin-left: -20px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.content-section {
+  position: relative;
+  background-color: black;
+  color: white;
+  padding: 40px;
+  text-align: center;
+  margin-left: -150px;
+  margin-top: 115px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.content-sec{
+ position: absolute;
+ left: 12px;
+}
+
+.header1{
+  margin-left: -400px;
+}
+.header2{
+  margin-left: -4px;
+}
+
+.header3{
+  margin-top: 5px;
+  margin-left: 63px;
+}
+
+.content-sec2{
+  display: flex;
+  top: 230px;
+  position: absolute;
+  left: 200px;
+  margin-left: -120px;
+  gap: 100px;
+ }
+
+ .trans-image{
+  background-color: transparent;
+  height: 100px;
+  width: 100px;
+ }
+
+.icon-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  opacity: 0.3; /* Adjust opacity as needed */
+}
+/* CardLayout.css*/
+.card-layout {
+  position: relative;
+  width: 1263px;
+  height: 100vh;
+  background-image: url("../Images/10.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} 
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap: 20px;
+  max-width: 80%;
+  z-index: 2; /* Ensure the cards appear above the background */
+}
+
+/* .card {
+  background-color: rgba(0, 0, 0, 0.7); 
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+} */
+
+.card {
+  position: relative;
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.8));
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.5s ease-in-out, transform 0.3s, box-shadow 0.3s; /* Add transition for background */
+  overflow: hidden; /* Prevent gradient overflow */
+}
+
+.card:hover {
+  background: linear-gradient(135deg, #f9a825, #f57c00); /* Change to the desired hover colors */
+  transform: translateY(-10px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  /* text-color: rgb(48, 48, 48); */
+}
+
+.card:hover* {
+  color: rgb(48, 48, 48);
+  transition: color 0.3s ease;
+}
+
+/* .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+} */
+
+.card-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #f9a825; /* Highlighted icon color */
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.card-text {
+  font-size: 14px;
+  line-height: 1.5;
+  color: white;
+}
+
+/* General Section Styling */
+.projects-section {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Grid Layout for Projects
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  justify-items: center;
+  width: 1200px;
+  margin-left: 180px;
+  margin-right: 90px;
+} */
+
+
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  width: 350px;
+  /* max-width: 300px; */
+  height: 350px;
+  border-radius: 1px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  margin-bottom: 35px;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1px;
+}
+
+/* Overlay Styling */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 165, 0, 0.7); /* Transparent orange */
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translate(-100%, -100%); /* Start from top-left corner */
+}
+
+.project-card:hover .overlay {
+  opacity: 1;
+  transform: translate(0, 0); /* Fill the entire image */
+}
+
+.project-title {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.pr-text{
+  margin-top: 80px;
+  height: 100px;
+  width: 100%;
+  margin-left: 600px;
+  justify-content: center;
+}
+
+.section-title{
+  margin-left: 50px;
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.section-subtitle{
+  margin-left: -20px;
+  font-size: large;
+}
+
+.qm {
+  display: flex;
+  height: 350px;
+  width: 1263px;
+  background-image: url('../Images/12.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+
+.sm {
+  background-color: rgba(0, 0, 0, 0.644);
+  color: white;
+  padding: 40px;
+  text-align: center;
+  width: 1263px;
+}
+
+.get-quote-button {
+  background-color: #ff6600; /* Orange color */
+  color: white;
+  border: none;
+  padding: 10px 20px; /* Adjust padding for size */
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center; /* Ensures proper alignment of text */
+  display: inline-block; /* Allows the button to adapt to its content */
+  width: auto; /* Makes the width dynamic */
+}
+
+.get-quote-button:hover{
+  background-color: #febc36;
+  color: black;
+}
+.sm h2{
+  color: white;
+    margin-top: 70px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.sm p{
+  font-family: cursive;
+}
+
+/* Main container */
+.mains {
+  display: flex;
+  flex-direction: column;
+  width: 1000px;
+  min-height: 100%; /* Fills viewport height */
+  background-color: white; 
+  padding: 40px; /* Padding around the edges */
+}
+
+/* Testimonial section */
+.testimonials {
+  width: 1150px;
+  margin-top: 70px;
+  margin-left: 25px;
+  margin-right: 120px;
+  gap: 20px;
+  height: 1px;
+  flex: 1; /* Takes up remaining space after stats section */
+  overflow: hidden; 
+  margin-bottom: -30px; /* Spacing between sections */
+  display: flex; /* Arranges cards horizontally */
+}
+
+/* Individual testimonial card */
+.testimonialcard {
+  height: 300px;
+  width: 20px;
+  flex: 1; /* Makes cards equally sized */
+  padding: 20px;
+  background-color: black; /* White background */
+  border-radius: 5px; /* Rounded corners */
+  margin: 10px; /* Spacing between cards */
+  text-align: center; /* Centers content within card */
+  transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+/* Active testimonial card (hover effect) */
+.testimonialcard.active {
+  transform: scale(1.05); /* Slightly scales up on hover */
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); /* More prominent shadow on hover */
+}
+.q{
+  width: 50px;
+  height: 50px;
+}
+/* Quote icon */
+.quote-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.tquote{
+  color: white;
+  margin-top: 6px;
+}
+
+.styles-line{
+  height: 1px;
+  background-color: rgb(206, 206, 206);
+  width: 90%;
+  margin-top: 20px;
+  margin-left: 20px;  
+}
+
+/* User information section */
+.userinfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.userinfo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-right: 15px;
+  border-color: 2px solid  white;
+}
+
+.userinfo h4 {
+  margin-top: -20px;
+  color: rgb(255, 166, 0);
+  font-size: 18px;
+
+}
+
+.userinfo p {
+  color:white;
+  font-size: 18px;
+  font-family: cursive;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+
+
+/* Stats section */
+.stats-section {
+  width: 1000px;
+  margin-left: 100px;
+  gap: 20px;
+  display: flex;
+  /* flex-wrap: wrap; Allows stats to wrap on smaller screens */
+  justify-content: space-between; /* Evenly distributes stats */
+}
+
+/* Individual stat card */
+.stat-card {
+  flex: 1 0 20%; /* Makes stats responsive, minimum width 20% */
+  text-align: center;
+  padding: 20px;
+  margin-top: 10px;
+  margin-bottom: -20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.stat-card img{
+  width: 100px;
+  height: 100px;
+}
+
+
+/* Dots navigation */
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+  margin-bottom: 50px;
+  margin-left: 200px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ccc; /* Light gray color for inactive dots */
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.dot.active {
+  background-color: #007bff; /* Blue color for active dot */
+}
+
+
+
+
+@media (max-width: 768px) {
+  .card-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .card-container {
+    grid-template-columns: 1fr; /* 1 card per row on mobile */
+  }
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-image img {
+    max-width: 100%;
+  }
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+
+
+
+
+.slide-content .buttons {
+  display: flex;
+  flex-direction: row; /* Stack buttons vertically */
+  align-items: flex-start; /* Align buttons to the left */
+  gap: 10px; /* Add spacing between buttons */
+  margin-top: 20px; /* Add margin to separate buttons from text */
+}
+
+.slide-content .buttons .btn-primary,
+.slide-content .buttons .btn-secondary {
+  font-size: 20px; /* Smaller text */
+  padding: 5px 20px; /* Adjust padding */
+  width: auto; /* Ensure buttons are not full width */
+  max-width: 150px; /* Restrict maximum width */
+  border-radius: 5px; /* Optional rounded corners */
+  background-color: #3498db; /* Button color */
+  color: #fff; /* Text color */
+  border: none; /* Remove border */
+  cursor: pointer; /* Pointer on hover */
+  transition: all 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+.slide-content .buttons .btn-primary:hover,
+.slide-content .buttons .btn-secondary:hover {
+  background-color: #2980b9; /* Darken on hover */
+}
+.ddd {
+  background-image: url('../Images/9.jpg');
+  background-size: cover; /* Ensures the image covers the entire container */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents image tiling */
+  width: 1263px; /* Full width */
+  height: 100vh; /* Adjust height as needed */
+  display: flex; /* Enables centering of child elements */
+  align-items: center; /* Vertically centers the content */
+  justify-content: center; /* Horizontally centers the content */
+}
+
+.video-section {
+  text-align: center;
+  max-width: 600px; /* Restricts the width of the content */
+  color: #fff; /* Text color for better contrast against the background */
+}
+
+.video-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  margin-top: -10px;
+}
+
+.video-description {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ddd; /* Adjusted color for better visibility */
+}
+
+.homepage-video {
+  max-width: 100%; /* Adjust the size as needed */
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers horizontally */
+  justify-content: center; /* Centers vertically */
+  text-align: center; /* Centers text alignment */
+  padding: 1rem; /* Optional: Add padding for spacing */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional: Adds a shadow for styling */
+  border: 1px solid #ddd; /* Optional: Adds a border for styling */
+  border-radius: 8px; /* Optional: Adds rounded corners */
+}
+
+@media (min-width: 1500px) {
+  .card-section {
+    width: 1330px;
+  }
+
+  .slide {
+    width: 1513px;
+  }
+  .about-section{
+    width: 1230px;
+    margin-left: 100px;
+  }
+  .card-layout{
+    width: 1513px;
+  }
+  .maincon{
+    width: 1513px;
+  }
+  .ddd{
+    width: 1513px;
+  }
+  .qm{
+    width: 1513px;
+  }
+  .sm{
+    width: 1513px;
+  }
+  .testimonials{
+    margin-left: 150px;
+  }
+  .dots{
+    margin-left: 450px;
+  }
+  .stats-section{
+    margin-left: 200px;
+  }
+}
+
+
+.texti{
+    color:#e0e6ed;
+}

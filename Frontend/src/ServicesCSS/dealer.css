@@ -1,0 +1,351 @@
+.mc {
+    display: flex;
+    height: 450px;
+    width: 1513px;
+    background-image: url('../../public/Images/homeimages/3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+  }
+  
+  .sbar{
+    margin-left: -500px;
+    margin-top: -100px;
+  }
+
+  .mbar{
+    margin-left: 40px;
+    margin-top: -90px;
+  }
+  .cs {
+    background-color:transparent;
+    color: white;
+    margin-left:1000px;
+    padding: 40px;
+    text-align: center;
+    width: 1580px;
+  }
+  
+  .get-quote-button {
+    background-color: #ff6600; /* Orange color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .get-quote-button:hover{
+    background-color: #febc36;
+    color: black;
+  }
+  .head1{
+      margin-left: -950px;
+      margin-top: 180px;
+      font-size: 60px;
+      color: rgb(47, 241, 47);
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+  }
+  
+  .head2{
+    margin-left: -1000px;
+    font-size: 20px;
+    margin-top: -5px;
+    font-family: cursive;
+  }
+.servicetitle{
+  font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: -20px;
+    color: #333;
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+/* Container styling */
+.services-container {
+    text-align: center;
+    padding: 50px 20px;
+    background-color:white;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 40px;
+  }
+  
+  /* Title and subtitle */
+  .services-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgb(8, 59, 33);
+  }
+
+  .serv{
+    margin-left: 85px;
+  }
+  
+  .services-subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-top: 0px;
+    /* margin-left: 700px; */
+  }
+  
+  /* Grid container */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-top: 20px;
+  }
+  
+  /* Individual cards */
+  .service-card {
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Icon styling */
+  .service-icon {
+    font-size: 2rem;
+    color: #e67e22; /* Orange color */
+    margin-bottom: 15px;
+  }
+  
+  /* Card title */
+  .servicess-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: -20px;
+    color: #333;
+    margin-left: 70px;
+  }
+
+  .hp{
+    margin-bottom: 30px;
+  }
+  
+  /* Description */
+  .service-description {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  
+  /* Global styles */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1200px;
+  padding: 20px;
+  position: relative;
+  margin-bottom: -100px;
+}
+
+.content {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.sub-heading {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #a78560; 
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  margin-top: -150px;
+  margin-left: -100px;
+}
+
+.main-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2c2c2c; /* Dark Gray */
+  margin-bottom: 20px;
+  line-height: 1.2;
+  margin-left: -460px;
+  margin-top: -20px;
+}
+
+.main-heading span {
+  color: #d39f5c; 
+}
+
+.description {
+  font-size: 1rem;
+  color: #4a4a4a; /* Medium Gray */
+  line-height: 1.6;
+  margin-bottom: 8px;
+  margin-top: -2px;
+}
+
+.descc{
+  margin-top: -20px;
+  margin-left: -300px;
+}
+
+/* Image Styling */
+.image-container {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: -10px; /* Overlap effect */
+}
+
+.farming-image {
+  width: 80%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.categories-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+}
+
+.categories-heading {
+  font-size: 24px;
+  font-weight: bold;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color: #333;
+  margin-bottom: 10px;
+ margin-top: 20px;
+  padding-bottom: 5px;
+}
+
+
+.styleline{
+  height: 1px;
+  background-color: rgb(183, 177, 177);
+  width: 100%;
+  margin-top: 5px;
+  margin-left: 10px;
+  margin-bottom: 25px;
+}
+
+
+.stylelines{
+  height: 1px;
+  background-color: rgb(183, 177, 177);
+  width: 1240px;
+  margin-top: 5px;
+  margin-left: 165px;
+  margin-bottom: 25px;
+}
+
+
+
+.pp{
+  margin-top: 14px;
+  margin-bottom: 15px;
+}
+
+.pp h2{
+  color: #333;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.category-image {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.category-image img {
+  width: auto;
+  height: 100%;
+  object-fit: cover;
+}
+
+.category-image img:hover,.category-name:hover{
+  cursor: pointer;
+}
+
+.category-name {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.appsd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 1400px;
+  margin-left: 110px;
+}
+
+/* Overall container */
+.brandc {
+  max-width: 1580px;
+  padding: 10px;
+  text-align: center;
+  margin-top: 40px;
+  background-color: rgb(87, 183, 108);
+}
+
+.ppp{
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.ppp h2{
+  color: #333;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Brand slider */
+.sliderb {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  display: grid;
+  grid-template-columns: repeat(8,1fr);
+  gap: -50px;
+  justify-content: center;
+  align-items: center;
+  margin-left: -20px;
+}
+
+.imgg img{
+  height: 100px;
+  width: 100px;
+}
+
